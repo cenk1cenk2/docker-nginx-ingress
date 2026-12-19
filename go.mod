@@ -3,8 +3,8 @@ module gitlab.kilic.dev/docker/nginx-ingress
 go 1.27.0
 
 require (
-	github.com/cenk1cenk2/plumber/v7 v7.2.20
-	github.com/urfave/cli/v3 v3.15.2
+	github.com/cenk1cenk2/plumber/v7 v7.2.22
+	github.com/urfave/cli/v3 v3.16.0
 )
 
 require (
@@ -17,7 +17,7 @@ require (
 	github.com/charmbracelet/x/windows v0.2.2 // indirect
 	github.com/clipperhouse/displaywidth v0.11.0 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
-	github.com/creasty/defaults v1.11.0 // indirect
+	github.com/creasty/defaults v1.11.1 // indirect
 	github.com/gabriel-vasile/mimetype v1.4.16 // indirect
 	github.com/go-playground/locales v0.14.2 // indirect
 	github.com/go-playground/universal-translator v0.18.2 // indirect
