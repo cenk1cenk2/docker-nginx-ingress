@@ -110,8 +110,8 @@ update-docker-hub-readme:
   stage: post
   extends: .update-docker-hub-readme
   variables:
-    README_DESCRIPTION: |
-      A very basic and dirty supervisor for multiple tasks running inside a Docker container.
+    README_SHORT_DESCRIPTION: |-
+      Nginx ingress for docker-compose: streams load-balance containers defined in a JSON env var.
   needs:
     - job: container
       artifacts: false
