@@ -105,15 +105,13 @@ manifest:
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH || $CI_PIPELINE_SOURCE == "schedule"
     - if: $CI_COMMIT_TAG
-      variables:
-        CONTAINER_MANIFEST_TARGET: $CI_COMMIT_TAG
 
 update-docker-hub-readme:
   stage: post
   extends: .update-docker-hub-readme
   variables:
-    README_DESCRIPTION: |
-      A very basic and dirty supervisor for multiple tasks running inside a Docker container.
+    README_SHORT_DESCRIPTION: |-
+      Nginx ingress for docker-compose: streams load-balance containers defined in a JSON env var.
   needs:
     - job: container
       artifacts: false
