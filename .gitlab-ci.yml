@@ -34,7 +34,7 @@ include:
     file:
       - /docker/update-docker-hub-readme.gitlab-ci.yml
   - project: devops/pipelines
-    ref: references@1.5.0
+    ref: references@1.6.0
     file: /references/workflow.gitlab-ci.yml
 
 install:
