@@ -3,8 +3,8 @@ module gitlab.kilic.dev/docker/nginx-ingress
 go 1.27.0
 
 require (
-	github.com/cenk1cenk2/plumber/v7 v7.2.29
-	github.com/urfave/cli/v3 v3.16.2
+	github.com/cenk1cenk2/plumber/v7 v7.2.30
+	github.com/urfave/cli/v3 v3.16.3
 )
 
 require (
