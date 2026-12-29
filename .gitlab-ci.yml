@@ -87,6 +87,7 @@ container:
   needs:
     - job: lint
       artifacts: false
+      optional: true
     - job: build
       artifacts: true
   rules:
